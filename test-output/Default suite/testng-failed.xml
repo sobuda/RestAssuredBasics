@@ -3,11 +3,37 @@
 <suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Default test(failed)">
     <classes>
-      <class name="postapiwithdiffbodytypes.PostCallsWithDifferentBodyData">
+      <class name="postapicalls.CreateUserAPITest">
         <methods>
-          <include name="postBodyWithMultifilesTest"/>
+          <include name="createUserWithJsonFile"/>
         </methods>
-      </class> <!-- postapiwithdiffbodytypes.PostCallsWithDifferentBodyData -->
+      </class> <!-- postapicalls.CreateUserAPITest -->
+      <class name="GetAPITestWithBDD.ContactsAPIsTest">
+        <methods>
+          <include name="getContactsAPITest"/>
+          <include name="setup"/>
+        </methods>
+      </class> <!-- GetAPITestWithBDD.ContactsAPIsTest -->
+      <class name="GetAPITestWithBDD.GoRestAPITest">
+        <methods>
+          <include name="getSingleUserTest"/>
+          <include name="setup"/>
+        </methods>
+      </class> <!-- GetAPITestWithBDD.GoRestAPITest -->
+      <class name="GetAPITestWithBDD.GetUsersWithQueryParam">
+        <methods>
+          <include name="setup"/>
+          <include name="getUserWithQuery"/>
+          <include name="getUserWithQueryHashMap"/>
+        </methods>
+      </class> <!-- GetAPITestWithBDD.GetUsersWithQueryParam -->
+      <class name="GetAPITestWithBDD.GetUserPostWithPathParam">
+        <methods>
+          <include name="setup"/>
+          <include name="getUserWithQuery"/>
+          <include name="getUserWithQueryDataProvider" invocation-numbers="0 1 2"/>
+        </methods>
+      </class> <!-- GetAPITestWithBDD.GetUserPostWithPathParam -->
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->

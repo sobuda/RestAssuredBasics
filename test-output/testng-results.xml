@@ -2,16 +2,16 @@
 <testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-12-06T23:07:10 GMT" name="Default suite" finished-at="2026-12-06T23:07:12 GMT" duration-ms="1880">
+  <suite started-at="2026-12-06T23:34:04 GMT" name="Default suite" finished-at="2026-12-06T23:34:06 GMT" duration-ms="1465">
     <groups>
     </groups>
-    <test started-at="2026-12-06T23:07:10 GMT" name="Default test" finished-at="2026-12-06T23:07:12 GMT" duration-ms="1880">
-      <class name="postapicalls.CreateUserTest">
-        <test-method signature="createUserandAssertWithGet()[pri:0, instance:postapicalls.CreateUserTest@2145b572]" started-at="2026-12-06T23:07:10 GMT" name="createUserandAssertWithGet" finished-at="2026-12-06T23:07:12 GMT" duration-ms="1869" status="PASS">
+    <test started-at="2026-12-06T23:34:04 GMT" name="Default test" finished-at="2026-12-06T23:34:06 GMT" duration-ms="1465">
+      <class name="pojoclasspackage.CreateUserWithPOJOTest">
+        <test-method signature="addUserTest()[pri:0, instance:pojoclasspackage.CreateUserWithPOJOTest@1cbbffcd]" started-at="2026-12-06T23:34:04 GMT" name="addUserTest" finished-at="2026-12-06T23:34:05 GMT" duration-ms="1455" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- createUserandAssertWithGet -->
-      </class> <!-- postapicalls.CreateUserTest -->
+        </test-method> <!-- addUserTest -->
+      </class> <!-- pojoclasspackage.CreateUserWithPOJOTest -->
     </test> <!-- Default test -->
   </suite> <!-- Default suite -->
 </testng-results>
