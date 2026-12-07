@@ -3,37 +3,12 @@
 <suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Default test(failed)">
     <classes>
-      <class name="postapicalls.CreateUserAPITest">
-        <methods>
-          <include name="createUserWithJsonFile"/>
-        </methods>
-      </class> <!-- postapicalls.CreateUserAPITest -->
-      <class name="GetAPITestWithBDD.ContactsAPIsTest">
-        <methods>
-          <include name="getContactsAPITest"/>
-          <include name="setup"/>
-        </methods>
-      </class> <!-- GetAPITestWithBDD.ContactsAPIsTest -->
-      <class name="GetAPITestWithBDD.GoRestAPITest">
-        <methods>
-          <include name="getSingleUserTest"/>
-          <include name="setup"/>
-        </methods>
-      </class> <!-- GetAPITestWithBDD.GoRestAPITest -->
-      <class name="GetAPITestWithBDD.GetUsersWithQueryParam">
+      <class name="pojoclasspackage.ContactsAPIWithPOJO">
         <methods>
           <include name="setup"/>
-          <include name="getUserWithQuery"/>
-          <include name="getUserWithQueryHashMap"/>
+          <include name="createNewContactWithLombok"/>
         </methods>
-      </class> <!-- GetAPITestWithBDD.GetUsersWithQueryParam -->
-      <class name="GetAPITestWithBDD.GetUserPostWithPathParam">
-        <methods>
-          <include name="setup"/>
-          <include name="getUserWithQuery"/>
-          <include name="getUserWithQueryDataProvider" invocation-numbers="0 1 2"/>
-        </methods>
-      </class> <!-- GetAPITestWithBDD.GetUserPostWithPathParam -->
+      </class> <!-- pojoclasspackage.ContactsAPIWithPOJO -->
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->
