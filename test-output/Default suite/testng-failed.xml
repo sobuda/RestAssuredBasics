@@ -3,12 +3,11 @@
 <suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Default test(failed)">
     <classes>
-      <class name="pojoclasspackage.ContactsAPIWithPOJO">
+      <class name="putcallwithbdd.UpdateUserTest">
         <methods>
-          <include name="setup"/>
-          <include name="createNewContactWithLombok"/>
+          <include name="postGetPutGetChainTest"/>
         </methods>
-      </class> <!-- pojoclasspackage.ContactsAPIWithPOJO -->
+      </class> <!-- putcallwithbdd.UpdateUserTest -->
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->

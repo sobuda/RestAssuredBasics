@@ -2,16 +2,16 @@
 <testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-12-07T12:13:21 GMT" name="Default suite" finished-at="2026-12-07T12:13:22 GMT" duration-ms="1210">
+  <suite started-at="2026-12-07T13:01:50 GMT" name="Default suite" finished-at="2026-12-07T13:01:52 GMT" duration-ms="2238">
     <groups>
     </groups>
-    <test started-at="2026-12-07T12:13:21 GMT" name="Default test" finished-at="2026-12-07T12:13:22 GMT" duration-ms="1210">
-      <class name="deserializationGetCalls.GetUserTestDeserialize">
-        <test-method signature="getSingleUserTest()[pri:0, instance:deserializationGetCalls.GetUserTestDeserialize@708f5957]" started-at="2026-12-07T12:13:21 GMT" name="getSingleUserTest" finished-at="2026-12-07T12:13:22 GMT" duration-ms="1199" status="PASS">
+    <test started-at="2026-12-07T13:01:50 GMT" name="Default test" finished-at="2026-12-07T13:01:52 GMT" duration-ms="2238">
+      <class name="deleteCallWithBDD.DeleteCallWithLombokGetDelChainTest">
+        <test-method signature="postGetDelGetChainTest()[pri:0, instance:deleteCallWithBDD.DeleteCallWithLombokGetDelChainTest@7ed7259e]" started-at="2026-12-07T13:01:50 GMT" name="postGetDelGetChainTest" finished-at="2026-12-07T13:01:52 GMT" duration-ms="2226" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- getSingleUserTest -->
-      </class> <!-- deserializationGetCalls.GetUserTestDeserialize -->
+        </test-method> <!-- postGetDelGetChainTest -->
+      </class> <!-- deleteCallWithBDD.DeleteCallWithLombokGetDelChainTest -->
     </test> <!-- Default test -->
   </suite> <!-- Default suite -->
 </testng-results>

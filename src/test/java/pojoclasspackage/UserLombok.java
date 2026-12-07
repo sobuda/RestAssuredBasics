@@ -9,7 +9,7 @@ import lombok.NoArgsConstructor;
 @Data
 @AllArgsConstructor
 @NoArgsConstructor
-public class UserLombok {
+public  class UserLombok {
 
 	private String name;
 	private String email;
