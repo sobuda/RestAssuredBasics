@@ -21,17 +21,6 @@ public class ContactsAPIWithPOJO {
 			RestAssured.baseURI = "https://thinking-tester-contact-list.herokuapp.com";
 		}
 
-			public String createEmail() {
-			
-	
-			String name = faker.name().fullName();
-			String firstName = faker.name().firstName();
-			String lastName = faker.name().lastName();
-	
-			String streetAddress = faker.address().streetAddress();
-			
-			return name+"@apiautomation.com";
-		}
 			
 			public String firstName() {
 				String firstName = faker.name().firstName();

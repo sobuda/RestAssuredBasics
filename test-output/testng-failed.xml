@@ -3,11 +3,11 @@
 <suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Default test(failed)">
     <classes>
-      <class name="putcallwithbdd.UpdateUserTest">
+      <class name="fakestoreapi.FakeUserTest">
         <methods>
-          <include name="postGetPutGetChainTest"/>
+          <include name="createFakeUserTest"/>
         </methods>
-      </class> <!-- putcallwithbdd.UpdateUserTest -->
+      </class> <!-- fakestoreapi.FakeUserTest -->
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->
